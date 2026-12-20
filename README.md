@@ -16,7 +16,17 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/teacherJ-1/netsketch-arena">NetSketch Arena · 网绘沙盘</a></h3>
+      <p><strong>手绘漫画风网络协议与真实密码学攻防沙盘</strong><br/><sub>Windows x64 · Electron + TypeScript + OpenSSL/国密</sub></p>
+      <p>欧漫钢笔水彩风格的可视化网络攻防教学沙盘：完整 L1–L7 控制面逐跳 LPM 转发（OSPF/BGP/RPKI/VLAN/VPN/TCP 滑动窗口）、15 种真密码学原语（含国密 SM2/SM3/SM4 与 AES-128-CCM），支持红蓝 ARP 欺骗 MITM 篡改被 AEAD 实时拒收，一键导出标准 <code>.pcap</code> 拖进 Wireshark 拆包。</p>
+      <p>
+        <a href="https://github.com/teacherJ-1/netsketch-arena/actions/workflows/ci.yml"><img src="https://github.com/teacherJ-1/netsketch-arena/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+        <a href="https://github.com/teacherJ-1/netsketch-arena/releases/latest"><img src="https://img.shields.io/github/v/release/teacherJ-1/netsketch-arena?color=168a76" alt="Release"/></a>
+      </p>
+      <p>→ <a href="https://github.com/teacherJ-1/netsketch-arena/releases/latest">下载便携版 EXE</a> · <a href="https://github.com/teacherJ-1/netsketch-arena/releases/download/v3.6.0/NetSketch-Arena-v3.6.0-Demo.mp4">观看 2 分钟 Wireshark 实战演示</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/teacherJ-1/clipbridge">ClipBridge</a></h3>
       <p><strong>离线蓝牙加密剪贴板</strong><br/><sub>Windows · Android (Beta) · iOS</sub></p>
       <p>不连 Wi-Fi、不走云端，通过低功耗蓝牙（BLE）把手机剪贴板安全传到 Windows。自研 CBv2 协议：隐身派生 UUID + P-256 ECDH 1-RTT 双向认证 + AES-256-GCM 防重放。</p>
@@ -26,7 +36,9 @@
       </p>
       <p>→ <a href="https://github.com/teacherJ-1/clipbridge/releases/latest">下载三端安装包</a> · <a href="https://github.com/teacherJ-1/clipbridge/blob/main/docs/PROTOCOL.md">CBv2 协议规范</a></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/teacherJ-1/chapter-paste">ChapterPaste</a></h3>
       <p><strong>分章批量复制粘贴助手</strong><br/><sub>Windows · Python 标准库零依赖</sub></p>
       <p>专为网文存稿与批量发文设计：监听 <code>Ctrl+V</code> 松手后自动装填下一条（章号 → 标题 → 正文），支持分章目录与整本 TXT 自动切分、<code>F7/F8/F9</code> 全局热键与多书断点续传。</p>
@@ -36,7 +48,7 @@
       </p>
       <p>→ <a href="https://github.com/teacherJ-1/chapter-paste/releases/latest">下载免 Python 独立 EXE</a></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/teacherJ-1/type-tray">TypeTray</a></h3>
       <p><strong>22 KB 系统托盘逐字输入</strong><br/><sub>Windows · 纯 C# / Win32 API</sub></p>
       <p>专治禁止 <code>Ctrl+V</code> 粘贴的网页表单、远程桌面与虚拟机输入框。复制 → 点托盘图标 → 点输入框，通过 Win32 <code>SendInput</code> 逐字键入中英文与 Emoji，高分屏精准适配。</p>
