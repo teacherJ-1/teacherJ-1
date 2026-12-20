@@ -18,8 +18,8 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/teacherJ-1/netsketch-arena">NetSketch Arena · 网绘沙盘</a></h3>
-      <p><strong>手绘漫画风网络协议与真实密码学攻防沙盘</strong><br/><sub>Windows x64 · Electron + TypeScript + OpenSSL/国密</sub></p>
-      <p>欧漫钢笔水彩风格的可视化网络攻防教学沙盘：完整 L1–L7 控制面逐跳 LPM 转发（OSPF/BGP/RPKI/VLAN/VPN/TCP 滑动窗口）、15 种真密码学原语（含国密 SM2/SM3/SM4 与 AES-128-CCM），支持红蓝 ARP 欺骗 MITM 篡改被 AEAD 实时拒收，一键导出标准 <code>.pcap</code> 拖进 Wireshark 拆包。</p>
+      <p><strong>手绘漫画风高阶互联网实战与密码学攻防沙盒</strong><br/><sub>Windows x64 · Electron + Web Worker + OpenSSL/国密</sub></p>
+      <p>欧漫钢笔水彩风格的可涌现互联网实战沙盒：独立 10Hz Web Worker 拥塞与尾丢包引擎、8 阶段可插拔管线（多网卡/Conntrack/SYN Cookie/SPAN）、BGP Gao-Rexford 商业策略（路由泄漏 + RTBH 65535:666 黑洞清洗）、PKI 证书链、混沌剧本、通用断言、DVR 复盘、乐高蓝图 Prefab 与零代码扩展包；支持 15 种真密码学原语及一键导出标准 <code>.pcap</code> 拖进 Wireshark 拆包。</p>
       <p>
         <a href="https://github.com/teacherJ-1/netsketch-arena/actions/workflows/ci.yml"><img src="https://github.com/teacherJ-1/netsketch-arena/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
         <a href="https://github.com/teacherJ-1/netsketch-arena/releases/latest"><img src="https://img.shields.io/github/v/release/teacherJ-1/netsketch-arena?color=168a76" alt="Release"/></a>
