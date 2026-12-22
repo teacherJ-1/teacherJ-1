@@ -18,8 +18,8 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/teacherJ-1/netsketch-arena">NetSketch Arena · 网绘沙盘</a></h3>
-      <p><strong>手绘漫画风全球级互联网架构与密码学攻防沙盒 (v6.1)</strong><br/><sub>Windows x64 · Electron + Web Worker + OpenSSL/国密</sub></p>
-      <p>欧漫钢笔水彩风格的高上限互联网实战沙盒：支持<strong>全球 BGP Anycast、真 5-Tuple ECMP 双活分摊、多区 OSPF 与 L2 广播风暴、AS 宏观分层钻取、跨请求 L7 Cookie 会话劫持与零 eval 微脚本 VM</strong>；v6.1 全面打磨专业交互手感（可拖拽三栏与抽屉、4 组主机紧凑子标签、设备/蓝图直拖落地、右键菜单、`Space/V/C/M/Ctrl+D/Ctrl+0` 快捷键、`Ctrl+K` 全局跳转命令面板），支持 15 种真密码学原语及一键导出标准 <code>.pcap</code> 拖进 Wireshark 拆包。</p>
+      <p><strong>手绘风格网络协议、真实密码学与红蓝攻防可视化桌面沙盘 (v6.2)</strong><br/><sub>Windows x64 · Electron + Web Worker + OpenSSL/国密</sub></p>
+      <p>面向网络协议与密码学攻防演示的桌面沙盘：底层执行 15 种真实密码学原语（含国密 SM2/SM3/SM4 与 AES-128-CCM）、逐跳 LPM / Multi-Area OSPF / eBGP 商业策略与 RPKI ROA / 5-Tuple ECMP / Anycast / 9 阶段可插拔管线与受限微脚本 VM；支持 AS 宏观分层钻取、可拖拽三栏、Drag &amp; Drop 直拖建网、`Ctrl+K` 命令面板及一键导出标准 <code>.pcap</code> 直接拖进 Wireshark 拆包。</p>
       <p>
         <a href="https://github.com/teacherJ-1/netsketch-arena/actions/workflows/ci.yml"><img src="https://github.com/teacherJ-1/netsketch-arena/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
         <a href="https://github.com/teacherJ-1/netsketch-arena/releases/latest"><img src="https://img.shields.io/github/v/release/teacherJ-1/netsketch-arena?color=168a76" alt="Release"/></a>
