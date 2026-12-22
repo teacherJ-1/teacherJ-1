@@ -18,13 +18,13 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/teacherJ-1/netsketch-arena">NetSketch Arena · 网绘沙盘</a></h3>
-      <p><strong>手绘风格网络协议、真实密码学与红蓝攻防可视化桌面沙盘 (v6.2)</strong><br/><sub>Windows x64 · Electron + Web Worker + OpenSSL/国密</sub></p>
-      <p>面向网络协议与密码学攻防演示的桌面沙盘：底层执行 15 种真实密码学原语（含国密 SM2/SM3/SM4 与 AES-128-CCM）、逐跳 LPM / Multi-Area OSPF / eBGP 商业策略与 RPKI ROA / 5-Tuple ECMP / Anycast / 9 阶段可插拔管线与受限微脚本 VM；支持 AS 宏观分层钻取、可拖拽三栏、Drag &amp; Drop 直拖建网、`Ctrl+K` 命令面板及一键导出标准 <code>.pcap</code> 直接拖进 Wireshark 拆包。</p>
+      <p><strong>手绘风格网络协议、真实密码学与红蓝攻防桌面/Web 沙盘 (v7.0)</strong><br/><sub>Web Demo · Windows / macOS / Linux · Electron + OpenSSL/国密</sub></p>
+      <p>开箱即用的网络协议与密码学攻防可视化沙盘：内置 15 种真实密码学原语（含国密 SM2/SM3/SM4 与 AES-128-CCM）、逐跳 LPM / Multi-Area OSPF / eBGP 商业策略与 RPKI ROA / 5-Tuple ECMP / Anycast / 9 阶段管线与受限微脚本 VM；支持 <strong>GitHub Pages 在线体验、暗夜黑板手绘主题、中英双语 i18n</strong>、AS 宏观钻取、<code>Ctrl+K</code> 命令面板及一键导出标准 <code>.pcap</code> 拖进 Wireshark 拆包。</p>
       <p>
         <a href="https://github.com/teacherJ-1/netsketch-arena/actions/workflows/ci.yml"><img src="https://github.com/teacherJ-1/netsketch-arena/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
         <a href="https://github.com/teacherJ-1/netsketch-arena/releases/latest"><img src="https://img.shields.io/github/v/release/teacherJ-1/netsketch-arena?color=168a76" alt="Release"/></a>
       </p>
-      <p>→ <a href="https://github.com/teacherJ-1/netsketch-arena/releases/latest">下载便携版 EXE</a> · <a href="https://github.com/teacherJ-1/netsketch-arena/releases/download/v3.6.0/NetSketch-Arena-v3.6.0-Demo.mp4">观看 2 分钟 Wireshark 实战演示</a></p>
+      <p>→ <a href="https://teacherj-1.github.io/netsketch-arena/">在线 Web Demo</a> · <a href="https://github.com/teacherJ-1/netsketch-arena/releases/latest">下载三端桌面版 (Win/macOS/Linux)</a> · <a href="https://github.com/teacherJ-1/netsketch-arena/releases/download/v3.6.0/NetSketch-Arena-v3.6.0-Demo.mp4">2 分钟 Wireshark 演示</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/teacherJ-1/clipbridge">ClipBridge</a></h3>
